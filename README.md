@@ -22,7 +22,7 @@
 <br>
 
 <div align="center">
-  <img src="https://drive.google.com/file/d/1je2ScUxDzzDZO9r8-lnhOK1tZEae_OdV/view?usp=drive_link" alt="App Image" width="80%">
+ **Live Demo:** [click here](https://airpollutionmodelproject-cqdzwjpkm888pcyvczevwp.streamlit.app/) width="80%">
 </div>
 
 ---
@@ -104,4 +104,5 @@ Follow these instructions to get a copy of the project up and running on your lo
 
 <details>
 <summary>📁 Project File Structure</summary>
+
 
